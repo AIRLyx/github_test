@@ -1,0 +1,38 @@
+{
+  "autoUpdatesChannel": "latest",
+  "theme": "light-daltonized",
+  "model": "sonnet",
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "",
+    "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_MODEL": "deepseek-v4-pro",
+    "CLAUDE_CODE_EFFORT_LEVEL": "max",
+    "ENABLE_TOOL_SEARCH": "true",
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "enabledMcpjsonServers": [
+    "excel",
+    "word",
+    "powerpoint",
+    "pdf"
+  ],
+  "enabledPlugins": {
+    "playwright@claude-plugins-official": true,
+    "context7@claude-plugins-official": true
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "powershell -NoProfile -Command \"$d=[Console]::In.ReadToEnd()|ConvertFrom-Json; Write-Output $d.workspace.current_dir\""
+  },
+  "permission": {
+    "allow": [
+      "Bash(*)", "Read(*)", "Write(*)", "Edit(*)", "Glob(*)", "Grep(*)",
+      "WebFetch(*)", "WebSearch(*)",
+      "mcp__excel", "mcp__word", "mcp__powerpoint", "mcp__pdf",
+      "mcp__context7", "mcp__playwright"
+    ]
+  }
+}
